@@ -11,7 +11,7 @@ export class PlateResponse {
   fechaRegistro: Date | null;
   observaciones: string | null;
   response: string;
-  status: HttpStatus;
+  status: string;
 
   static error(
     numero: string,
@@ -21,7 +21,7 @@ export class PlateResponse {
     const res = new PlateResponse();
     res.numPlaca = numero;
     res.response = mensaje;
-    res.status = status;
+    res.status = HttpStatus[status];
     return res;
   }
 }

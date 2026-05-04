@@ -5,6 +5,7 @@ import { AppService } from './app.service';
 import { PlatesModule } from './plates/plates.module';
 import { Plate } from './plates/entities/plate.entity';
 import { ConfigModule, ConfigService } from '@nestjs/config';
+import { CaptchaModule } from './captcha/captcha.module';
 
 @Module({
   imports: [
@@ -26,6 +27,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
       }),
     }),
     PlatesModule,
+    CaptchaModule,
   ],
   controllers: [AppController],
   providers: [AppService],

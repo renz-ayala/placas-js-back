@@ -44,7 +44,7 @@ export class PlatesService {
       res.estado = plate.estado;
       res.fechaRegistro = plate.fecha_registro;
       res.observaciones = plate.observaciones;
-      res.status = HttpStatus.OK;
+      res.status = HttpStatus[HttpStatus.OK];
       res.response = 'Operación Correcta';
       return res;
     } catch (error) {
